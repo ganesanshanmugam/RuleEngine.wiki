@@ -1,1 +1,16 @@
-Welcome to the RuleEngine wiki!
+**Minikube**
+
+Minikube is a tool that makes it easy to run Kubernetes locally. Minikube runs a single-node Kubernetes cluster inside a VM on your laptop for users looking to try out Kubernetes or develop with it day-to-day.
+
+More details can be found at https://github.com/kubernetes/minikube
+
+
+Minikube has been installed and configured in the environment. Check that it is properly installed, by running the minikube version command:
+
+`minikube version`
+
+Start the cluster, by running the minikube start command:
+
+`minikube start`
+
+Great! You now have a running Kubernetes cluster in your online terminal. Minikube started a virtual machine for you, and a Kubernetes cluster is now running in that VM.
